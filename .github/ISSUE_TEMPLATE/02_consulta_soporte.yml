@@ -1,0 +1,29 @@
+name: "Consulta Técnica o Soporte al Cliente"
+description: "Reporta una duda sobre instalación, activación de licencia o uso del programa."
+title: "[Soporte] "
+labels: ["soporte"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de abrir una consulta, revisa nuestro [Manual de Usuario](../blob/main/docs/MANUAL_DE_USUARIO.md).
+        Para asistencia directa privada escribe a **villatechnolgy@gmail.com** o **davidvillalona33@gmail.com**.
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Área de la consulta"
+      options:
+        - "Instalación en Windows"
+        - "Activación de licencia o cambio de PC"
+        - "Clipeado Automático / DVR"
+        - "ClipForge Studio (Editor NLE)"
+        - "Rendimiento y consumo de recursos"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Describe tu consulta"
+      placeholder: "Indica tu versión de Windows y qué necesitas lograr (no compartas tokens ni contraseñas)."
+    validations:
+      required: true

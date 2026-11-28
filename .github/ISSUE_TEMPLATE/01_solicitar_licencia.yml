@@ -1,0 +1,36 @@
+name: "Solicitar Licencia o Adquirir LiveClip Studio"
+description: "Solicita una licencia oficial (Professional o Complete) o una actualización de edición."
+title: "[Licencia] "
+labels: ["licencias", "comercial"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        El instalador público de **LiveClip Studio** requiere una licencia oficial emitida por **Villa Tech Studio** para activar todas sus funciones.
+        También puedes escribirnos directamente a **villatechnolgy@gmail.com** o **davidvillalona33@gmail.com**.
+        > **Privacidad:** Nunca publiques contraseñas, claves privadas ni comprobantes sensibles en un issue público.
+  - type: dropdown
+    id: edition
+    attributes:
+      label: "Edición de interés"
+      options:
+        - "LiveClip Complete (Clipeado IA + Editor ClipForge Studio NLE)"
+        - "LiveClip Professional (Clipeado IA + Exportación Directa)"
+        - "Actualizar de Professional a Complete"
+        - "Licencia Offline permanente (equipo sin Internet)"
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: "Tu correo o medio de contacto preferido"
+      placeholder: "ejemplo@estudio.com"
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: "Cuéntanos brevemente tu proyecto o canal"
+      placeholder: "Ej. Clips diarios para directos de entretenimiento / podcast en YouTube y TikTok…"
+    validations:
+      required: true

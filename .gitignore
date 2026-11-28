@@ -1,0 +1,5 @@
+*.exe
+*.tmp
+_payload*
+Thumbs.db
+.DS_Store

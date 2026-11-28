@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="LiveClip Studio v2.0 — Villa Tech Studio">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090A0D"/>
+      <stop offset="55%" stop-color="#0F1117"/>
+      <stop offset="100%" stop-color="#141322"/>
+    </linearGradient>
+    <radialGradient id="accentGlow" cx="82%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#6941ED" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#5133E4" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090A0D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6941ED" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#8F73FF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#6941ED" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420" rx="18" fill="url(#bgGrad)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#microGrid)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#accentGlow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="17.25" fill="none" stroke="#262A34" stroke-width="1.5"/>
+  <rect x="120" y="1" width="960" height="2" fill="url(#accentLine)"/>
+
+  <!-- Top Header Strip -->
+  <g transform="translate(56, 42)">
+    <rect x="0" y="0" width="218" height="30" rx="15" fill="#14171F" stroke="#2A2F3D"/>
+    <circle cx="16" cy="15" r="4" fill="#9578FF"/>
+    <text x="30" y="19" fill="#D5D9E3" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.8">VILLA TECH STUDIO</text>
+
+    <rect x="942" y="0" width="146" height="30" rx="15" fill="#14171F" stroke="#2A2F3D"/>
+    <text x="1015" y="19" text-anchor="middle" fill="#A5ACB8" font-family="Consolas, monospace" font-size="11.5" font-weight="600">RELEASE v2.0.0</text>
+  </g>
+
+  <!-- Main Title Block -->
+  <g transform="translate(56, 118)">
+    <!-- Geometric Studio Emblem -->
+    <g transform="translate(0, 6)">
+      <rect x="0" y="0" width="64" height="64" rx="15" fill="#131620" stroke="#303647" stroke-width="1.5"/>
+      <rect x="6" y="6" width="52" height="52" rx="11" fill="none" stroke="#6941ED" stroke-opacity="0.45" stroke-width="1.2"/>
+      <path d="M23 19 L46 32 L23 45 Z" fill="#F4F4F6"/>
+      <path d="M16 14 L22 14 M16 14 L16 20 M48 50 L42 50 M48 50 L48 44" stroke="#8F73FF" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <text x="84" y="34" fill="#F5F6F8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">LIVECLIP STUDIO</text>
+    <text x="84" y="67" fill="#9DA4B2" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18.5" font-weight="400">Suite Autónoma de Clipping Inteligente y Postproducción Vertical</text>
+  </g>
+
+  <!-- Subtitle Statement -->
+  <text x="56" y="242" fill="#C7CCD6" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5">
+    Convierte transmisiones en vivo y vídeos largos en clips verticales listos para publicar — 100% procesados en tu PC,
+  </text>
+  <text x="56" y="266" fill="#C7CCD6" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5">
+    con subtítulos multi-voz, encuadre inteligente al hablante y editor multipista profesional integrado.
+  </text>
+
+  <!-- Bottom Feature Pills -->
+  <g transform="translate(56, 316)">
+    <g>
+      <rect x="0" y="0" width="208" height="44" rx="10" fill="#13161E" stroke="#282D38"/>
+      <text x="16" y="18" fill="#8F73FF" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">PLATAFORMA</text>
+      <text x="16" y="34" fill="#F1F3F6" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Windows 10 / 11 (64-bit)</text>
+    </g>
+
+    <g transform="translate(224, 0)">
+      <rect x="0" y="0" width="218" height="44" rx="10" fill="#13161E" stroke="#282D38"/>
+      <text x="16" y="18" fill="#47CD89" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">PRIVACIDAD</text>
+      <text x="16" y="34" fill="#F1F3F6" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">100% Procesamiento Local</text>
+    </g>
+
+    <g transform="translate(458, 0)">
+      <rect x="0" y="0" width="214" height="44" rx="10" fill="#13161E" stroke="#282D38"/>
+      <text x="16" y="18" fill="#8F73FF" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">INSTALACIÓN</text>
+      <text x="16" y="34" fill="#F1F3F6" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Todo Incluido · Offline Ready</text>
+    </g>
+
+    <g transform="translate(688, 0)">
+      <rect x="0" y="0" width="212" height="44" rx="10" fill="#13161E" stroke="#282D38"/>
+      <text x="16" y="18" fill="#8F73FF" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">EDICIONES</text>
+      <text x="16" y="34" fill="#F1F3F6" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Professional &amp; Complete</text>
+    </g>
+
+    <g transform="translate(916, 0)">
+      <rect x="0" y="0" width="172" height="44" rx="10" fill="#F4F4F6"/>
+      <text x="86" y="27" text-anchor="middle" fill="#0B0C0E" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Licencia Oficial</text>
+    </g>
+  </g>
+</svg>

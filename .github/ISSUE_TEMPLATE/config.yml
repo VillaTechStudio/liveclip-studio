@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Escribir por correo oficial (Villa Tech Studio)"
+    url: "mailto:villatechnolgy@gmail.com?subject=Solicitud%20de%20Licencia%20LiveClip%20Studio"
+    about: "Contacto comercial directo para adquirir LiveClip Professional o Complete."
+  - name: "Contacto directo propietario"
+    url: "mailto:davidvillalona33@gmail.com?subject=Consulta%20Comercial%20LiveClip%20Studio"
+    about: "Atención directa para cotizaciones, estudios o licencias empresariales."
+  - name: "Leer Manual de Usuario Completo"
+    url: "https://github.com/elrubio0880-cell/liveclip-studio/blob/main/docs/MANUAL_DE_USUARIO.md"
+    about: "Guía paso a paso de instalación, activación, clipeado automático y ClipForge Studio."

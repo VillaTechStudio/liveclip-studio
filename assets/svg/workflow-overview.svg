@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Flujo de producción de LiveClip Studio">
+  <rect width="1200" height="250" rx="16" fill="#0B0C0E" stroke="#232732" stroke-width="1.5"/>
+
+  <text x="40" y="42" fill="#8F73FF" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.8">FLUJO DE PRODUCCIÓN AUTÓNOMO EN TU ORDENADOR</text>
+  <text x="40" y="66" fill="#F1F3F6" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">De una emisión en directo o vídeo largo a clips listos para publicar</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(40, 92)">
+    <rect width="256" height="122" rx="12" fill="#12141B" stroke="#262B38"/>
+    <text x="20" y="30" fill="#8F73FF" font-family="Consolas, monospace" font-size="12" font-weight="700">01 / INGESTA SEGURA</text>
+    <text x="20" y="56" fill="#F4F4F6" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">Directos y Archivos</text>
+    <text x="20" y="80" fill="#9DA4B2" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Conecta YouTube, Kick, Twitch,</text>
+    <text x="20" y="98" fill="#9DA4B2" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">TikTok o archivos locales sin subir nada.</text>
+  </g>
+
+  <path d="M304 153 L322 153 M317 148 L322 153 L317 158" stroke="#6941ED" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <g transform="translate(330, 92)">
+    <rect width="256" height="122" rx="12" fill="#12141B" stroke="#262B38"/>
+    <text x="20" y="30" fill="#8F73FF" font-family="Consolas, monospace" font-size="12" font-weight="700">02 / MOTOR PULSO v3+</text>
+    <text x="20" y="56" fill="#F4F4F6" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">Selección Narrativa</text>
+    <text x="20" y="80" fill="#9DA4B2" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Identifica historias completas con</text>
+    <text x="20" y="98" fill="#9DA4B2" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">gancho inicial, desarrollo y remate.</text>
+  </g>
+
+  <path d="M594 153 L612 153 M607 148 L612 153 L607 158" stroke="#6941ED" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <g transform="translate(620, 92)">
+    <rect width="256" height="122" rx="12" fill="#12141B" stroke="#262B38"/>
+    <text x="20" y="30" fill="#8F73FF" font-family="Consolas, monospace" font-size="12" font-weight="700">03 / DIRECCIÓN Y VOZ</text>
+    <text x="20" y="56" fill="#F4F4F6" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">Encuadre y Subtítulos</text>
+    <text x="20" y="80" fill="#9DA4B2" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Sigue al hablante activo real y genera</text>
+    <text x="20" y="98" fill="#9DA4B2" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">40 estilos animados y multi-voz.</text>
+  </g>
+
+  <path d="M884 153 L902 153 M897 148 L902 153 L897 158" stroke="#6941ED" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4 -->
+  <g transform="translate(910, 92)">
+    <rect width="250" height="122" rx="12" fill="#141322" stroke="#5133E4"/>
+    <text x="20" y="30" fill="#B5A3FF" font-family="Consolas, monospace" font-size="12" font-weight="700">04 / SALIDA FINAL</text>
+    <text x="20" y="56" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700">Exportar o Pulir en NLE</text>
+    <text x="20" y="80" fill="#C7CCD6" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Descarga en MP4 / ZIP al instante o</text>
+    <text x="20" y="98" fill="#C7CCD6" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">perfecciona en ClipForge Studio.</text>
+  </g>
+</svg>

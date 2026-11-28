@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Comparativa de ediciones Professional y Complete">
+  <rect width="1200" height="340" rx="16" fill="#0B0C0E" stroke="#232732" stroke-width="1.5"/>
+
+  <!-- Professional Card -->
+  <g transform="translate(36, 30)">
+    <rect width="546" height="280" rx="14" fill="#111319" stroke="#272C38" stroke-width="1.5"/>
+    <rect x="24" y="24" width="142" height="26" rx="6" fill="#1A1E28" stroke="#2D3342"/>
+    <text x="95" y="41" text-anchor="middle" fill="#D5D9E3" font-family="Consolas, monospace" font-size="11.5" font-weight="700">LIVECLIP PROFESSIONAL</text>
+    <text x="24" y="82" fill="#F4F4F6" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Clipeado Autónomo Completo</text>
+    <text x="24" y="106" fill="#9DA4B2" font-family="Segoe UI, Arial, sans-serif" font-size="13">Ideal para creadores y equipos que editan fuera o publican directo.</text>
+
+    <g transform="translate(24, 134)" fill="#D5D9E3" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+      <circle cx="7" cy="-4" r="3" fill="#47CD89"/><text x="20" y="0">Motor de detección inteligente idéntico al 100% (sin límites artificiales)</text>
+      <circle cx="7" cy="24" r="3" fill="#47CD89"/><text x="20" y="28">Todas las plataformas compatibles y corte manual DVR en directo</text>
+      <circle cx="7" cy="52" r="3" fill="#47CD89"/><text x="20" y="56">Exportación directa MP4 vertical/horizontal, SRT/ASS, ZIP y Redes</text>
+      <circle cx="7" cy="80" r="3" fill="#47CD89"/><text x="20" y="84">Monitor de consumo CPU/RAM/GPU + licencia online, híbrida u offline</text>
+      <circle cx="7" cy="108" r="3" fill="#6B7280"/><text x="20" y="112" fill="#8A919E">Sin Editor Multipista integrado (actualizable en 1 clic a Complete)</text>
+    </g>
+  </g>
+
+  <!-- Complete Card -->
+  <g transform="translate(618, 30)">
+    <rect width="546" height="280" rx="14" fill="#131222" stroke="#6941ED" stroke-width="1.8"/>
+    <rect x="24" y="24" width="136" height="26" rx="6" fill="#6941ED"/>
+    <text x="92" y="41" text-anchor="middle" fill="#FFFFFF" font-family="Consolas, monospace" font-size="11.5" font-weight="700">LIVECLIP COMPLETE</text>
+    <rect x="170" y="24" width="128" height="26" rx="6" fill="#211A3A" stroke="#5133E4"/>
+    <text x="234" y="41" text-anchor="middle" fill="#C4B5FD" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">SUITE TODO EN UNO</text>
+
+    <text x="24" y="82" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Clipeado + ClipForge Studio NLE</text>
+    <text x="24" y="106" fill="#C7CCD6" font-family="Segoe UI, Arial, sans-serif" font-size="13">Todo Professional más estudio multipista profesional integrado.</text>
+
+    <g transform="translate(24, 134)" fill="#ECEEF4" font-family="Segoe UI, Arial, sans-serif" font-size="13.5">
+      <circle cx="7" cy="-4" r="3" fill="#9578FF"/><text x="20" y="0">Todo lo incluido en LiveClip Professional sin restricciones</text>
+      <circle cx="7" cy="24" r="3" fill="#9578FF"/><text x="20" y="28">Centro de Proyectos y Línea de Tiempo multipista en tiempo real (60 fps)</text>
+      <circle cx="7" cy="52" r="3" fill="#9578FF"/><text x="20" y="56">60 transiciones escénicas, 40 plantillas de subtítulos y 33 fuentes</text>
+      <circle cx="7" cy="80" r="3" fill="#9578FF"/><text x="20" y="84">Edición palabra por palabra, separación multi-voz y Focus al Hablante</text>
+      <circle cx="7" cy="108" r="3" fill="#9578FF"/><text x="20" y="112">Pista de audio A2, Gancho de Intriga al inicio y Modo Seguro opt-in</text>
+    </g>
+  </g>
+</svg>
