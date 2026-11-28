@@ -16,7 +16,7 @@ Guía oficial paso a paso para instalar, activar, operar y aprovechar al máximo
 8. [Clipeado Manual DVR en Tiempo Real](#8-clipeado-manual-dvr-en-tiempo-real)
 9. [ClipForge Studio NLE — Editor Multipista (Edición Complete)](#9-clipforge-studio-nle--editor-multipista-edición-complete)
 10. [Monitor de Hardware en Tiempo Real y Modos de Rendimiento](#10-monitor-de-hardware-en-tiempo-real-y-modos-de-rendimiento)
-11. [Mi Licencia, Cambio de Equipo, Doctor del Sistema y Desinstalación](#11-mi-licencia-cambio-de-equipo-doctor-del-sistema-y-desinstalación)
+11. [Actualizaciones Automáticas, Mi Licencia, Doctor del Sistema y Desinstalación](#11-actualizaciones-automáticas-rápidas-mi-licencia-y-desinstalación)
 
 ---
 
@@ -150,8 +150,12 @@ En la barra superior del estudio y de ClipForge Studio encontrarás el indicador
 
 ---
 
-## 11. Mi Licencia, Cambio de Equipo, Doctor del Sistema y Desinstalación
+## 11. Actualizaciones Automáticas Rápidas, Mi Licencia y Desinstalación
 
+- **Actualizaciones rápidas sin reinstalar todo el programa:**
+  - Al abrir **LiveClip Studio**, el botón de versión situado en la barra superior (`v2.0.1`) comprueba automáticamente si existe una mejora disponible.
+  - Cuando haya una versión nueva, aparecerá el aviso **`vX.Y.Z disponible`** con el resumen de novedades y su tamaño ligero (generalmente unos pocos MB).
+  - Pulsa **Descargar actualización** y después **Instalar parche y reiniciar ahora**: el programa verificará la autenticidad oficial de la descarga, actualizará solo los módulos necesarios y volverá a abrirse conservando intactos **todos tus clips, proyectos y tu licencia activa**.
 - **Mi Licencia:** consulta tu edición activa (`Professional` o `Complete`), vigencia, equipo autorizado, códigos de recuperación y opciones de sincronización o upgrade.
 - **Doctor del Sistema:** verifica en un vistazo que tu equipo de vídeo, disco libre y capacidades multimedia están al 100 % operativos y permite copiar un **diagnóstico redactado seguro** (sin rutas personales) para enviar a soporte.
 - **Desinstalación limpia:** abre **Desinstalar LiveClip Studio** desde el Menú Inicio o desde *Aplicaciones instaladas* de Windows. Por seguridad, **tus clips exportados y proyectos se conservan salvo que marques manualmente la casilla para borrarlos**.
