@@ -121,11 +121,11 @@ Ambas ediciones incluyen exactamente **la misma potencia de detección viral y c
 
 ---
 
-## Descarga Oficial e Instalación (`v2.0.1`)
+## Descarga Oficial e Instalación (`v2.0.1` + Auto-Actualización `v2.0.2`)
 
-El instalador oficial incluye todo lo necesario preempaquetado (`1.94 GiB` archivo único) para funcionar sin configuraciones manuales ni descargas externas de dependencias, además de **actualizaciones automáticas ligeras en 1 clic** desde la propia app para que no tengas que reinstalar futuras mejoras:
+El instalador oficial incluye todo lo necesario preempaquetado (`1.94 GiB` archivo único) para funcionar sin configuraciones manuales ni descargas externas de dependencias, además de **actualizaciones automáticas ligeras en 1 clic** desde la propia app (una vez instalado, LiveClip Studio actualiza al instante a **`v2.0.2`+** sin volver a descargar el instalador completo):
 
-1. Entra en [**GitHub Releases (`v2.0.1`)**](https://github.com/elrubio0880-cell/liveclip-studio/releases/latest) y descarga directamente [**`LiveClip_Studio_Setup_v2.0.1.exe`**](https://github.com/elrubio0880-cell/liveclip-studio/releases/latest/download/LiveClip_Studio_Setup_v2.0.1.exe) junto a [**`LiveClip_Studio_Setup_v2.0.1.sha256`**](https://github.com/elrubio0880-cell/liveclip-studio/releases/latest/download/LiveClip_Studio_Setup_v2.0.1.sha256).
+1. Entra en [**GitHub Releases (`v2.0.1` Instalador Base)**](https://github.com/VillaTechStudio/liveclip-studio/releases/tag/v2.0.1) y descarga directamente [**`LiveClip_Studio_Setup_v2.0.1.exe`**](https://github.com/VillaTechStudio/liveclip-studio/releases/download/v2.0.1/LiveClip_Studio_Setup_v2.0.1.exe) junto a [**`LiveClip_Studio_Setup_v2.0.1.sha256`**](https://github.com/VillaTechStudio/liveclip-studio/releases/download/v2.0.1/LiveClip_Studio_Setup_v2.0.1.sha256).
 2. *(Opcional recomendado)* Verifica la integridad del archivo en **PowerShell**:
 
 ```powershell
