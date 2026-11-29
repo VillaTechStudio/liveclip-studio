@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="assets/svg/hero-banner.svg" alt="LiveClip Studio v2.0.4 — Villa Tech Studio" width="100%" />
+<img src="assets/svg/hero-banner.svg" alt="LiveClip Studio v2.0.5 — Villa Tech Studio" width="100%" />
 
 <br/><br/>
 
 [![Sistema Operativo](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-181B22?style=for-the-badge&logo=windows&logoColor=white)](docs/REQUISITOS_Y_VERIFICACION.md)
-[![Versión](https://img.shields.io/badge/Versi%C3%B3n-v2.0.4-6941ED?style=for-the-badge)](SHA256SUMS.txt)
+[![Versión](https://img.shields.io/badge/Versi%C3%B3n-v2.0.5-6941ED?style=for-the-badge)](SHA256SUMS.txt)
 [![Privacidad](https://img.shields.io/badge/Procesamiento-100%25%20Local-0F5132?style=for-the-badge)](docs/FUNCIONES_Y_CAPACIDADES.md)
 [![Licencias](https://img.shields.io/badge/Ediciones-Professional%20%7C%20Complete-272C38?style=for-the-badge)](docs/EDICIONES_Y_LICENCIAS.md)
 
 <p>
-  <a href="https://github.com/VillaTechStudio/liveclip-studio/releases/latest/download/LiveClip_Studio_Setup_v2.0.4.exe"><strong>Descargar Instalador v2.0.4</strong></a>
+  <a href="https://github.com/VillaTechStudio/liveclip-studio/releases/download/v2.0.5/LiveClip_Studio_Setup_v2.0.5.exe"><strong>Descargar Instalador v2.0.5</strong></a>
   &nbsp;&bull;&nbsp;
   <a href="https://github.com/VillaTechStudio/liveclip-studio/issues/new/choose"><strong>Solicitar Licencia</strong></a>
   &nbsp;&bull;&nbsp;
@@ -29,7 +29,7 @@
 
 > [!IMPORTANT]
 > **Acceso mediante Licencia Oficial de Villa Tech Studio**  
-> Puedes descargar libremente el instalador oficial **`LiveClip_Studio_Setup_v2.0.4.exe`** desde la sección **Releases** de este repositorio.  
+> Puedes descargar libremente el instalador oficial **`LiveClip_Studio_Setup_v2.0.5.exe`** desde la sección **Releases** de este repositorio.  
 > El software incluye un sistema de protección criptográfica y vinculación por equipo: **para iniciar sesión y utilizar la aplicación es necesario contar con una licencia activa** (`Professional` o `Complete`) o un archivo certificado offline emitido por **Villa Tech Studio**.  
 >
 > **¿Quieres adquirir tu licencia o solicitar acceso?** Escríbenos directamente a:  
@@ -121,20 +121,20 @@ Ambas ediciones incluyen exactamente **la misma potencia de detección viral y c
 
 ---
 
-## Descarga Oficial e Instalación (`v2.0.4`)
+## Descarga Oficial e Instalación (`v2.0.5`)
 
-El instalador oficial incluye todo lo necesario preempaquetado (`1.94 GiB` archivo único) para funcionar sin configuraciones manuales ni descargas externas de dependencias, junto con arranque optimizado, soporte nativo de **Windows Aero Snap / Drag-to-Restore** y **actualizaciones automáticas ligeras en 1 clic** desde la propia app para futuras mejoras:
+El instalador oficial incluye todo lo necesario preempaquetado (`1.94 GiB` archivo único con librerías Visual C++ incluidas y arranque optimizado para cualquier PC Windows) junto con soporte nativo de **Windows Aero Snap / Drag-to-Restore** y **actualizaciones automáticas ligeras en 1 clic** desde la propia app para futuras mejoras:
 
-1. Entra en [**GitHub Releases (`v2.0.4` Latest)**](https://github.com/VillaTechStudio/liveclip-studio/releases/latest) y descarga directamente [**`LiveClip_Studio_Setup_v2.0.4.exe`**](https://github.com/VillaTechStudio/liveclip-studio/releases/latest/download/LiveClip_Studio_Setup_v2.0.4.exe) junto a [**`LiveClip_Studio_Setup_v2.0.4.sha256`**](https://github.com/VillaTechStudio/liveclip-studio/releases/latest/download/LiveClip_Studio_Setup_v2.0.4.sha256).
+1. Entra en [**GitHub Releases (`v2.0.5`)**](https://github.com/VillaTechStudio/liveclip-studio/releases/tag/v2.0.5) y descarga directamente [**`LiveClip_Studio_Setup_v2.0.5.exe`**](https://github.com/VillaTechStudio/liveclip-studio/releases/download/v2.0.5/LiveClip_Studio_Setup_v2.0.5.exe) junto a [**`LiveClip_Studio_Setup_v2.0.5.sha256`**](https://github.com/VillaTechStudio/liveclip-studio/releases/download/v2.0.5/LiveClip_Studio_Setup_v2.0.5.sha256).
 2. *(Opcional recomendado)* Verifica la integridad del archivo en **PowerShell**:
 
 ```powershell
-Get-FileHash .\LiveClip_Studio_Setup_v2.0.4.exe -Algorithm SHA256
-# Hash oficial v2.0.4:
-# b7831fa7058e606319059eaab706bdd5c1c765b8ad388d53fa3f24ad31eb805b
+Get-FileHash .\LiveClip_Studio_Setup_v2.0.5.exe -Algorithm SHA256
+# Hash oficial v2.0.5:
+# 34cfeab5c9fb19af5452a7c3444f7ce1a3d27f29275e74bded413c2ce662888b
 ```
 
-3. Ejecuta **`LiveClip_Studio_Setup_v2.0.4.exe`**, confirma Windows SmartScreen si aparece (*Más información → Ejecutar de todas formas*), elige tu carpeta de destino y espera a que finalice la instalación limpia.
+3. Ejecuta **`LiveClip_Studio_Setup_v2.0.5.exe`**, confirma Windows SmartScreen si aparece (*Más información → Ejecutar de todas formas*), elige tu carpeta de destino y espera a que finalice la instalación limpia.
 
 > **Documentación completa:** [Manual de Usuario Completo](docs/MANUAL_DE_USUARIO.md) &nbsp;|&nbsp; [Requisitos del Sistema y Verificación](docs/REQUISITOS_Y_VERIFICACION.md)
 
@@ -149,7 +149,7 @@ Get-FileHash .\LiveClip_Studio_Setup_v2.0.4.exe -Algorithm SHA256
 | [docs/EDICIONES_Y_LICENCIAS.md](docs/EDICIONES_Y_LICENCIAS.md) | Diferencias entre `Professional` y `Complete`, licencias offline, cambios de equipo y upgrades |
 | [docs/REQUISITOS_Y_VERIFICACION.md](docs/REQUISITOS_Y_VERIFICACION.md) | Requisitos de hardware, verificación `SHA-256`, SmartScreen y desinstalación segura |
 | [CONTACTO_COMERCIAL.md](CONTACTO_COMERCIAL.md) | Canales directos de contacto, plantilla de solicitud de compra y atención comercial |
-| [SHA256SUMS.txt](SHA256SUMS.txt) | Suma criptográfica oficial de los paquetes `v2.0.4` |
+| [SHA256SUMS.txt](SHA256SUMS.txt) | Suma criptográfica oficial de los paquetes `v2.0.5` |
 
 ---
 
