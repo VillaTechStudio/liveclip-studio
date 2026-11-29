@@ -1,4 +1,4 @@
-# Verificación Criptográfica SHA-256 — LiveClip Studio v2.0.1
+# Verificación Criptográfica SHA-256 — LiveClip Studio v2.0.4
 
-1432e8be9f78044c2fd509f2e8046119f106f5ef854167978aea43f8873dae88 *LiveClip_Studio_Setup_v2.0.1.exe
-1956ad9d176dc2621958948c3afafab22bdbb1e618f99f25ad03f7c46a534f47 *LiveClip_Patch_v2.0.1.zip
+b7831fa7058e606319059eaab706bdd5c1c765b8ad388d53fa3f24ad31eb805b *LiveClip_Studio_Setup_v2.0.4.exe
+fdcbdb2b5821af79d4bd2f849a2683fc41e90ec75d4be8bf9811486fe7d3c052 *LiveClip_Patch_v2.0.4.zip

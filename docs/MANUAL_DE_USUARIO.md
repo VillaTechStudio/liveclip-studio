@@ -32,7 +32,7 @@ Guía oficial paso a paso para instalar, activar, operar y aprovechar al máximo
 
 ## 2. Instalación Limpia Paso a Paso
 
-1. Descarga `LiveClip_Studio_Setup_v2.0.0.exe` desde la sección **Releases** de este repositorio y verifica su integridad siguiendo [Requisitos y Verificación](REQUISITOS_Y_VERIFICACION.md).
+1. Descarga `LiveClip_Studio_Setup_v2.0.4.exe` desde la sección **Releases** de este repositorio y verifica su integridad siguiendo [Requisitos y Verificación](REQUISITOS_Y_VERIFICACION.md).
 2. Haz doble clic en el instalador. Si aparece Windows SmartScreen, pulsa **Más información → Ejecutar de todas formas**.
 3. En la ventana de instalación de **Villa Tech Studio**:
    - Comprueba la ruta de destino (por defecto `%LOCALAPPDATA%\Programs\Villa Tech Studio\LiveClip Studio`) o pulsa **Cambiar…** para elegir otra carpeta o unidad con suficiente espacio libre.

@@ -19,14 +19,14 @@
 
 ## 2. Verificación Criptográfica del Instalador (`SHA-256`)
 
-Antes de ejecutar `LiveClip_Studio_Setup_v2.0.1.exe`, puedes confirmar en 3 segundos que tu descarga coincide exactamente bit a bit con el lanzamiento oficial publicado en **GitHub Releases**:
+Antes de ejecutar `LiveClip_Studio_Setup_v2.0.4.exe`, puedes confirmar en 3 segundos que tu descarga coincide exactamente bit a bit con el lanzamiento oficial publicado en **GitHub Releases**:
 
-1. Descarga tanto `LiveClip_Studio_Setup_v2.0.1.exe` como `LiveClip_Studio_Setup_v2.0.1.sha256` en la misma carpeta (por ejemplo `Descargas`).
+1. Descarga tanto `LiveClip_Studio_Setup_v2.0.4.exe` como `LiveClip_Studio_Setup_v2.0.4.sha256` en la misma carpeta (por ejemplo `Descargas`).
 2. Abre **PowerShell** en esa carpeta y ejecuta:
 
 ```powershell
-Get-FileHash .\LiveClip_Studio_Setup_v2.0.1.exe -Algorithm SHA256
-Get-Content .\LiveClip_Studio_Setup_v2.0.1.sha256
+Get-FileHash .\LiveClip_Studio_Setup_v2.0.4.exe -Algorithm SHA256
+Get-Content .\LiveClip_Studio_Setup_v2.0.4.sha256
 ```
 
 3. Comprueba que ambas cadenas hexadecimales sean **100 % idénticas** antes de iniciar la instalación. También puedes consultar [SHA256SUMS.txt](../SHA256SUMS.txt).

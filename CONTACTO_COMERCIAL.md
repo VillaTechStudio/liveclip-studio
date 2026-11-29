@@ -14,7 +14,7 @@ Descargar e instalar **LiveClip Studio** desde este repositorio es libre para ev
 |---|---|---|
 | **Correo Comercial Oficial** | [`villatechnolgy@gmail.com`](mailto:villatechnolgy@gmail.com?subject=Adquisici%C3%B3n%20de%20Licencia%20LiveClip%20Studio) | Compra de licencias `Professional` y `Complete`, planes para estudios y licencias offline |
 | **Contacto Directo del Propietario** | [`davidvillalona33@gmail.com`](mailto:davidvillalona33@gmail.com?subject=Licencia%20LiveClip%20Studio) | Atención prioritaria, renovaciones, upgrades y traslados de equipo |
-| **Solicitud en GitHub** | [Abrir formulario de solicitud](https://github.com/elrubio0880-cell/liveclip-studio/issues/new/choose) | Registrar interés comercial si prefieres que te contactemos vía GitHub |
+| **Solicitud en GitHub** | [Abrir formulario de solicitud](https://github.com/VillaTechStudio/liveclip-studio/issues/new/choose) | Registrar interés comercial si prefieres que te contactemos vía GitHub |
 
 ---
 
